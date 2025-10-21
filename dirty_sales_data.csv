@@ -1,0 +1,101 @@
+Order_ID,Customer_Name,Product,Quantity,Price,Order_Date,Region
+ORD1001,Alice,Tablet,3,20,17-08-2022, 
+ORD1002,Bob,Printer,4,10,32/13/2022,South
+ORD1003,Alice,Printer,2,$60,2023/10/28,South
+ORD1004,Eve,Laptop,2,$60,09-03-2023,South
+ORD1005,Frank,Laptop,1,40,2022/04/10,
+ORD1006,Alice,Tablet,4,₹50,2022/05/08,North
+ORD1007,Frank,Printer,2,$60,32/13/2022,South
+ORD1008,Bob,Mouse,1,40,2022/10/12,South
+ORD1009,David,Tablet,3,$60,Dec 01 2023, 
+ORD1010,David,Mouse,4,40,Oct 04 2022, 
+ORD1011,Frank,Laptop,2,,2022/02/02,East
+ORD1012,Frank,Mouse,two,40,Feb 10 2023,West
+ORD1013,Charlie,Mouse,two,₹50,Jul 06 2023,West
+ORD1014,Grace,Keyboard,2,20,06-06-2023,North
+ORD1015,Charlie,Tablet,4,₹50,Mar 07 2022,West
+ORD1016,Alice,Tablet,two,10,2023/11/30, 
+ORD1017,Eve,Monitor,2,40,Jan 04 2022,East
+ORD1018,Charlie,Printer,1,,Oct 03 2023,
+ORD1019,Charlie,Keyboard,2,₹50,Jun 28 2023,East
+ORD1020,Bob,Keyboard,3,20,Mar 01 2022,North
+ORD1021,,Laptop,,,2022/05/09,
+ORD1022,Grace,Mouse,,,2023/12/08,West
+ORD1023,Frank,Monitor,,40,04-05-2022,East
+ORD 1024 ,David,Printer,2,10,14-03-2022,South
+ORD1025,Alice,Keyboard,1,₹50,2022/09/01,South
+ORD1026,,Mouse,4,,21-02-2023, 
+ORD1027,Grace,Monitor,4,,Feb 25 2022,North
+ORD1028,Frank,Laptop,2,20,14-07-2022,West
+ORD1029,,Mouse,1,40,32/13/2022, 
+ORD1030,Alice,Laptop,2,20,21-02-2023,West
+ORD1031,Charlie,Monitor,1,40,2022/09/29,East
+ORD1032,,Mouse,2,30,Aug 11 2022, 
+ORD1033,Frank,Laptop,1,₹50,May 04 2023,South
+ORD1034,Bob,Mouse,1,₹50,11-03-2022,West
+ORD1035,David,Printer,,10,32/13/2022, 
+ORD1036,Frank,Keyboard,2,$60,2022/11/18,South
+ORD1037,Eve,Monitor,3,,32/13/2022,
+ORD1038,Bob,Laptop,,20,2023/06/03,North
+ORD1039,Frank,Keyboard,2,40,Jul 11 2023, 
+ORD1040,Eve,Tablet,1,20,28-09-2022, 
+ORD1041,Eve,Keyboard,,20,Dec 18 2022,East
+ORD1042,Eve,Laptop,1,$60,10-03-2023,North
+ORD1043,Charlie,Tablet,3,20,2023/03/29,
+ORD 1044 ,Bob,Tablet,2,₹50,Feb 06 2022,
+ORD1045,Charlie,Laptop,3,30,10-02-2022, 
+ORD1046,Bob,Keyboard,,,Feb 21 2023,South
+ORD1047,David,Mouse,2,40,2022/01/26,West
+ORD1048,David,Keyboard,2,,20-12-2023,West
+ORD1049,,Keyboard,3,,Aug 22 2022,South
+ORD1050,Eve,Laptop,3,30,Oct 19 2023,
+ORD1051,Alice,Laptop,3,20,2023/08/18,North
+ORD1052,Grace,Keyboard,two,,Nov 18 2022,North
+ORD1053,David,Keyboard,1,$60,32/13/2022,
+ORD1054,David,Keyboard,4,10,Nov 12 2023,East
+ORD1055,Bob,Tablet,3,₹50,2022/11/13,West
+ORD1056,Charlie,Mouse,4,$60,24-01-2023,
+ORD1057,Grace,Printer,1,30,Oct 21 2022,
+ORD1058,,Monitor,4,$60,Aug 07 2022,South
+ORD1059,Eve,Printer,two,$60,27-09-2023, 
+ORD1060,David,Mouse,1,10,Sep 08 2022,North
+ORD1061,David,Tablet,two,40,22-05-2023, 
+ORD1062,Bob,Monitor,2,20,14-12-2023,
+ORD1063,Bob,Monitor,2,,Apr 21 2023,
+ORD1064,,Printer,two,₹50,Mar 13 2023,West
+ORD1065,,Monitor,3,,2022/09/11,
+ORD1066,David,Keyboard,4,10,2024/01/01,East
+ORD1067,Bob,Mouse,2,20,Jan 28 2023,South
+ORD1068,Grace,Keyboard,,40,32/13/2022,West
+ORD1069,Alice,Printer,4,40,2022/01/07,West
+ORD1070,Grace,Printer,two,$60,14-07-2023,West
+ORD1071,Grace,Monitor,1,40,2022/12/11, 
+ORD1072,,Mouse,,₹50,Jan 28 2022,
+ORD1073,Bob,Tablet,4,20,2023/04/18,West
+ORD1074,,Keyboard,3,,2023/01/24,East
+ORD1075,,Laptop,two,₹50,2022/02/23,South
+ORD1076,Alice,Laptop,2,20,21-01-2022,South
+ORD1077,Bob,Printer,2,40,2023/12/18,South
+ORD1078,Bob,Mouse,3,10,32/13/2022,East
+ORD1079,Grace,Monitor,two,20,Mar 19 2022,South
+ORD1080,Eve,Tablet,,,May 04 2022,North
+ORD1081,Grace,Tablet,3,10,03-06-2023,West
+ORD1082,Bob,Monitor,3,$60,2023/04/16,South
+ORD1083,Eve,Printer,,,May 11 2023,
+ORD1084,David,Laptop,3,40,Sep 07 2022,
+ORD1085,Frank,Laptop,4,,29-11-2022,East
+ORD1086,Frank,Keyboard,,$60,Oct 10 2022,South
+ORD1087,Grace,Monitor,,,Sep 04 2022, 
+ORD1088,Alice,Laptop,3,20,2023/02/19, 
+ORD1089,,Printer,,30,Mar 12 2023,East
+ORD1090,,Keyboard,3,30,25-08-2022,East
+ORD1091,Charlie,Mouse,2,$60,May 11 2023,
+ORD1092,Bob,Mouse,3,20,05-01-2023, 
+ORD1093,Eve,Laptop,1,₹50,27-10-2022, 
+ORD1094,,Laptop,1,₹50,2022/10/19,East
+ORD1095,Alice,Keyboard,4,10,08-03-2022,
+ORD1096,Alice,Mouse,2,,31-07-2023,South
+ORD1097,Grace,Printer,,,Sep 26 2023,West
+ORD1098,,Keyboard,,40,09-11-2022,
+ORD1099,Bob,Mouse,two,20,28-09-2022,South
+ORD1100,Bob,Mouse,1,40,2023/04/07,East
